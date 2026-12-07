@@ -487,6 +487,7 @@ footer {
         <option value="en">English</option>
         <option value="kn">ಕನ್ನಡ</option>
         <option value="hi">हिन्दी</option>
+        <option value="te">తెలుగు</option>
       </select>
     </div>
   </div>
@@ -1003,6 +1004,20 @@ kn: {
   voiceScript:"ಚರಣ್ ಅವರ ಅಗ್ರಿಸೆನ್ಸ್‌ಗೆ ಸ್ವಾಗತ. ನೀವು ಎಲೆಗಳ ಫೋಟೋ ಪರಿಶೀಲಿಸಬಹುದು, ಮಣ್ಣಿನ ಸ್ಥಿತಿಯನ್ನು ದಾಖಲಿಸಬಹುದು ಮತ್ತು ಬೆಳೆ ಸಲಹೆಗಳನ್ನು ಪಡೆಯಬಹುದು. ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ, ತಿಳಿದಿರುವ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ ಮತ್ತು ಪರದೆಯಲ್ಲಿರುವ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ. ಬೆಳೆ ಸಲಹೆಗಳನ್ನು ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರಿಂದ ಪರಿಶೀಲಿಸಿಕೊಳ್ಳಿ."
 },
 
+te: {
+    title: "చరణ్ అగ్రిసెన్స్",
+    subtitle: "స్మార్ట్ వ్యవసాయ సహాయకుడు",
+    leafTitle: "ఆకు ఆరోగ్య పరిశీలన",
+    soilTitle: "నేల పరిస్థితి నమోదు",
+    upload: "చిత్రాన్ని అప్‌లోడ్ చేయండి",
+    camera: "కెమెరాతో ఫోటో తీయండి",
+    review: "నా నమూనాలను పరిశీలించండి",
+    clear: "అన్నీ తొలగించండి",
+    voice: "సూచనలను వినండి",
+    readResults: "ఫలితాలను వినండి",
+    stopVoice: "వాయిస్ ఆపండి"
+}
+
 hi: {
   brand:"चरण का एग्रीसेंस",
   languageLabel:"🌐 भाषा",
@@ -1197,6 +1212,7 @@ function speak(text) {
     en:"en-IN",
     kn:"kn-IN",
     hi:"hi-IN"
+    te: "te-IN"
   };
 
   speech.lang = voiceLanguage[currentLanguage];
